@@ -1,0 +1,12 @@
+[package]
+name = "ml_scheduler"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ndarray = "0.15"
+rand = "0.8"
+
+[[bin]]
+name = "ml_scheduler"
+path = "ml_scheduler.rs"
